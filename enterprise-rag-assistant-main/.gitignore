@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Database and data files
+qdrant_storage/
+local_docs.pkl
+*.pkl
+hospital_data.db
+company_data.db
+custom_data.db
+data/hospital_raw/*.xlsx
+data/hospital_raw/*.zip
+
+# Tokens and keys
+Tokens.txt
+.env
+
+# Streamlit/OS specific
+.streamlit/
+.DS_Store

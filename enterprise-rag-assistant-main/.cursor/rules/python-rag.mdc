@@ -1,0 +1,13 @@
+---
+description: Python and RAG implementation standards
+globs: **/*.py
+alwaysApply: false
+---
+
+# Python / RAG Standards
+
+- Use type hints on new public functions when parameters are non-obvious.
+- Groq models: `llama-3.1-8b-instant` (fast), `llama3-70b-8192` (routing/SQL).
+- Never log or commit API keys; read from Streamlit session/sidebar only.
+- Retrieval: dense (Qdrant k=5) + sparse (BM25 k=5) → dedupe → FlashRank top 3.
+- Answers must be grounded in retrieved context; use faithfulness critic before saving to `past_queries`.

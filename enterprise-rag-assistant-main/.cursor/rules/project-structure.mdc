@@ -1,0 +1,39 @@
+---
+description: Medical Assist AI layout, naming, and pipeline order
+alwaysApply: true
+---
+
+# Medical Assist AI — Project Rules
+
+## Folder order = user journey (Streamlit sidebar)
+
+| Step | Folder | Purpose |
+|------|--------|---------|
+| 01 | `step_01_authentication/` | Groq + optional LangSmith API keys |
+| 02 | `step_02_engine/` | Embeddings, Qdrant, LLM clients, session vectorstores |
+| 03 | `step_03_knowledge_base/` | Upload docs/CSV, ingest into Qdrant/SQLite, wipe brain |
+| 04 | `step_04_monitoring/` | RAM footprint metrics |
+| 05 | `step_05_visualization/` | t-SNE vector map |
+| 06 | `step_06_query/` | Text input, unified RAG answer, metrics UI |
+
+## Backend logic (not UI steps)
+
+- `core/retrieval/` — hybrid dense+sparse search, FlashRank rerank
+- `core/pipeline/` — safety, tool router, web search, orchestrator, fallback
+- `core/security/` — document PII scan, locate, redact (before chunking)
+- `core/sql/` — schema introspection, text-to-SQL
+- `core/evaluation/` — faithfulness critic
+## Conventions
+
+- One clear responsibility per file; split when a module exceeds ~120 lines.
+- Remove unused imports and dead code (no legacy `get_answer` / `get_sql_answer` in UI).
+- Comments only for non-obvious business or security behavior.
+- Entry point: `app.py` only wires steps; no RAG logic inline.
+- Vector DB: local Qdrant at `./qdrant_storage`, collection `my_documents`.
+- Agents: read `AGENTS.md` then the five files in `context/` (see `context/README.md`).
+- Parent repo root `context/` is Market Scanner specs — not this app.
+
+## When editing
+
+- Match existing import style: `from core.pipeline.orchestrator import get_unified_answer`.
+- Do not rename step folders without updating `app.py` and this rule.

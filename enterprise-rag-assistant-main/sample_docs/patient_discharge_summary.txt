@@ -1,0 +1,48 @@
+PATIENT DISCHARGE SUMMARY
+Riverside General Hospital — Internal Medicine
+
+Patient Name: Maria Lopez
+Medical Record Number: MR-2024-55821
+Date of Admission: 15 January 2024
+Date of Discharge: 19 January 2024
+Attending Physician: Dr. James Chen, MD
+
+CHIEF COMPLAINT
+Shortness of breath and chest tightness for 3 days.
+
+HISTORY OF PRESENT ILLNESS
+Maria Lopez is a 58-year-old female with a history of Type 2 Diabetes Mellitus and Hypertension who presented to the emergency department with progressive dyspnea and mild chest discomfort. She denied fever, leg swelling, or recent travel. Home medications included Metformin 500 mg twice daily and Lisinopril 10 mg once daily.
+
+HOSPITAL COURSE
+On admission, vital signs were: blood pressure 148/92 mmHg, heart rate 96 bpm, respiratory rate 22, oxygen saturation 93% on room air. Chest X-ray showed mild pulmonary congestion. BNP was elevated at 420 pg/mL. ECG showed sinus rhythm without acute ischemic changes.
+
+The patient was started on IV furosemide 40 mg daily and supplemental oxygen. Blood glucose was monitored; average fasting glucose during admission was 162 mg/dL. Endocrinology recommended increasing Metformin to 1000 mg twice daily and adding Empagliflozin 10 mg once daily.
+
+By hospital day 4, symptoms improved. Oxygen was weaned off. Patient was ambulating independently and tolerating a low-sodium diabetic diet.
+
+DISCHARGE DIAGNOSES
+1. Acute decompensated heart failure, NYHA Class II
+2. Type 2 Diabetes Mellitus, uncontrolled
+3. Essential Hypertension
+
+DISCHARGE MEDICATIONS
+- Furosemide 40 mg orally once daily
+- Metformin 1000 mg orally twice daily
+- Empagliflozin 10 mg orally once daily
+- Lisinopril 20 mg orally once daily (dose increased from 10 mg)
+- Aspirin 81 mg orally once daily
+
+DISCHARGE INSTRUCTIONS
+- Low-sodium diet (less than 2 grams sodium per day)
+- Daily weight monitoring; call if weight increases more than 2 kg in 2 days
+- Follow up with cardiology in 1 week
+- Follow up with primary care in 2 weeks
+- Return to ED for worsening shortness of breath, chest pain, or dizziness
+
+TEST RESULTS AT DISCHARGE
+- Hemoglobin A1c: 8.1%
+- Serum creatinine: 1.0 mg/dL
+- Potassium: 4.2 mEq/L
+
+Signed: Dr. James Chen, MD
+Date: 19 January 2024

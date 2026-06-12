@@ -1,0 +1,15 @@
+---
+description: Repos_51 workspace — Medical Assist AI routing
+alwaysApply: true
+---
+
+# Workspace routing
+
+- **Medical Assist AI (Streamlit):** `medical-assist-ai/` (legacy folder name: `enterprise-rag-assistant-main/`)
+  - Read `AGENTS.md` in that folder before non-trivial edits.
+  - Context: `context/` inside the app folder (five core files).
+  - Rules: `.cursor/rules/` inside the app folder.
+
+- **Root `context/`:** Market Scanner / Go API specs — not this app.
+
+- Product name: **Medical Assist AI** (not Enterprise RAG).
